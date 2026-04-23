@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Francisco Javier & Rosa Elena — Boda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Cinzel:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════
+       MUSIC PLAYER
+  ═══════════════════════════════════════════════ -->
+  <div class="music-player" id="musicPlayer">
+    <audio id="bgMusic" loop>
+      <source src="assets/Musica_de_Fondo.mp3" type="audio/mpeg" />
+    </audio>
+    <button class="music-btn" id="musicBtn" title="Reproducir música">
+      <i class="fas fa-music" id="musicIcon"></i>
+      <span class="music-ripple"></span>
+    </button>
+    <span class="music-label">♪ Música</span>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════
+       HERO SECTION
+  ═══════════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-particles" id="particles"></div>
+
+    <div class="hero-content">
+      <p class="hero-intro animate-fade-down">— Con alegría en nuestros corazones —</p>
+
+      <div class="names-container">
+        <h1 class="groom-name animate-fade-right">Francisco Javier</h1>
+        <div class="names-divider animate-scale">
+          <div class="divider-line"></div>
+          <i class="fas fa-ring divider-icon"></i>
+          <div class="divider-line"></div>
+        </div>
+        <h1 class="bride-name animate-fade-left">Rosa Elena</h1>
+      </div>
+
+      <p class="hero-tagline animate-fade-up">¡Se casan!</p>
+
+      <div class="hero-date animate-fade-up delay-2">
+        <div class="date-box">
+          <span class="date-day">Sábado</span>
+          <span class="date-num">23</span>
+          <span class="date-month">Mayo · 2026</span>
+        </div>
+      </div>
+
+      <a href="#invitacion" class="hero-cta animate-fade-up delay-3">
+        <span>Ver Invitación</span>
+        <i class="fas fa-chevron-down"></i>
+      </a>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       FRASE BÍBLICA
+  ═══════════════════════════════════════════════ -->
+  <section class="verse-section" id="invitacion">
+    <div class="verse-bg"></div>
+    <div class="container">
+      <div class="verse-card reveal">
+        <div class="verse-ornament top"></div>
+        <i class="fas fa-dove verse-icon"></i>
+        <blockquote class="verse-text">
+          "No me obligues a dejarte yéndome lejos de ti pues adonde tú vayas, iré yo, y donde tú vivas, viviré yo, tu pueblo será mi pueblo y tu Dios será mi Dios."
+        </blockquote>
+        <cite class="verse-ref">— Rut 1:16</cite>
+        <div class="verse-ornament bottom"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       COUNTDOWN
+  ═══════════════════════════════════════════════ -->
+  <section class="countdown-section">
+    <div class="countdown-bg"></div>
+    <div class="container">
+      <h2 class="section-title reveal">Cuenta Regresiva</h2>
+      <p class="section-sub reveal">Cada segundo nos acerca a nuestro gran día</p>
+      <div class="countdown-grid reveal">
+        <div class="count-card">
+          <span class="count-num" id="days">00</span>
+          <span class="count-label">Días</span>
+        </div>
+        <div class="count-sep">:</div>
+        <div class="count-card">
+          <span class="count-num" id="hours">00</span>
+          <span class="count-label">Horas</span>
+        </div>
+        <div class="count-sep">:</div>
+        <div class="count-card">
+          <span class="count-num" id="minutes">00</span>
+          <span class="count-label">Minutos</span>
+        </div>
+        <div class="count-sep">:</div>
+        <div class="count-card">
+          <span class="count-num" id="seconds">00</span>
+          <span class="count-label">Segundos</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       NOSOTROS / COUPLE
+  ═══════════════════════════════════════════════ -->
+  <section class="couple-section">
+    <div class="container">
+      <div class="couple-grid">
+        <div class="couple-card groom-card reveal">
+          <div class="couple-photo-frame">
+            <img src="assets/Novio_Francisco.png" alt="Francisco Javier" class="couple-photo" />
+            <div class="photo-border-glow"></div>
+          </div>
+          <div class="couple-info">
+            <i class="fas fa-male couple-icon"></i>
+            <h3 class="couple-name">Francisco Javier</h3>
+            <p class="couple-role">El Novio</p>
+            <div class="couple-divider-gold"></div>
+            <p class="couple-parents-label">Hijo de:</p>
+            <p class="couple-parents">Ramón López Hernández</p>
+            <p class="couple-parents">&amp; Virginia Martínez Antonio</p>
+          </div>
+        </div>
+
+        <div class="heart-center reveal">
+          <div class="heart-ring">
+            <i class="fas fa-heart heart-icon"></i>
+          </div>
+          <div class="heart-pulse"></div>
+        </div>
+
+        <div class="couple-card bride-card reveal">
+          <div class="couple-photo-frame">
+            <img src="assets/Novia_Rosa.png" alt="Rosa Elena" class="couple-photo" />
+            <div class="photo-border-glow"></div>
+          </div>
+          <div class="couple-info">
+            <i class="fas fa-female couple-icon"></i>
+            <h3 class="couple-name">Rosa Elena</h3>
+            <p class="couple-role">La Novia</p>
+            <div class="couple-divider-gold"></div>
+            <p class="couple-parents-label">Hija de:</p>
+            <p class="couple-parents">Nicolás Martínez Candelario <span class="cross-symbol">✝</span></p>
+            <p class="couple-parents">&amp; Estela Ignacio Cruz</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       PADRINOS
+  ═══════════════════════════════════════════════ -->
+  <section class="padrinos-section">
+    <div class="padrinos-bg"></div>
+    <div class="container">
+      <h2 class="section-title reveal">Padrinos de Velación</h2>
+      <div class="padrinos-ornament reveal">
+        <div class="orn-line"></div>
+        <i class="fas fa-star orn-star"></i>
+        <div class="orn-line"></div>
+      </div>
+      <div class="padrinos-card reveal">
+        <div class="padrin-item">
+          <div class="padrin-avatar">
+            <i class="fas fa-user-tie"></i>
+          </div>
+          <p class="padrin-name">Isaías Hernández Gómez</p>
+        </div>
+        <div class="padrinos-heart">
+          <i class="fas fa-infinity"></i>
+        </div>
+        <div class="padrin-item">
+          <div class="padrin-avatar female">
+            <i class="fas fa-user"></i>
+          </div>
+          <p class="padrin-name">Angelina Carlos Cruz</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       GALERÍA
+  ═══════════════════════════════════════════════ -->
+  <section class="gallery-section">
+    <div class="container">
+      <h2 class="section-title reveal">Nuestra Historia</h2>
+      <p class="section-sub reveal">Momentos que viven en nuestros corazones</p>
+      <div class="gallery-grid">
+        <div class="gallery-item item-1 reveal">
+          <img src="assets/Novios Casuales 1.jpg" alt="Novios" />
+          <div class="gallery-overlay">
+            <i class="fas fa-heart"></i>
+          </div>
+        </div>
+        <div class="gallery-item item-2 reveal">
+          <img src="assets/Novios Casuales 2.jpg" alt="Novios" />
+          <div class="gallery-overlay">
+            <i class="fas fa-heart"></i>
+          </div>
+        </div>
+        <div class="gallery-item item-3 reveal">
+          <img src="assets/Novios mirandose.png" alt="Novios" />
+          <div class="gallery-overlay">
+            <i class="fas fa-heart"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       EVENTO — IGLESIA & RECEPCIÓN
+  ═══════════════════════════════════════════════ -->
+  <section class="event-section">
+    <div class="event-bg"></div>
+    <div class="container">
+      <h2 class="section-title reveal">El Gran Día</h2>
+      <p class="section-sub reveal">Te esperamos para celebrar junto a nosotros</p>
+
+      <div class="event-grid">
+        <!-- MISA -->
+        <div class="event-card reveal">
+          <div class="event-card-glow"></div>
+          <div class="event-header">
+            <div class="event-icon-wrap church">
+              <i class="fas fa-church"></i>
+            </div>
+            <h3 class="event-title">Santa Misa</h3>
+          </div>
+          <div class="event-body">
+            <div class="event-detail">
+              <i class="fas fa-clock event-detail-icon"></i>
+              <div>
+                <span class="event-detail-label">Hora</span>
+                <span class="event-detail-val">4:00 PM</span>
+              </div>
+            </div>
+            <div class="event-detail">
+              <i class="fas fa-calendar-alt event-detail-icon"></i>
+              <div>
+                <span class="event-detail-label">Fecha</span>
+                <span class="event-detail-val">Sábado 23 · Mayo · 2026</span>
+              </div>
+            </div>
+            <div class="event-detail">
+              <i class="fas fa-map-marker-alt event-detail-icon"></i>
+              <div>
+                <span class="event-detail-label">Lugar</span>
+                <span class="event-detail-val">Parroquia San Isidro Labrador Zaragoza</span>
+              </div>
+            </div>
+          </div>
+          <div class="map-container">
+            <div class="map-placeholder church-map">
+              <div class="map-inner">
+                <i class="fas fa-map-marked-alt map-big-icon"></i>
+                <p>Iglesia</p>
+              </div>
+            </div>
+          </div>
+          <a href="https://maps.app.goo.gl/ZSJuksRRpoWQhy7r6" target="_blank" class="map-btn church-btn">
+            <i class="fas fa-directions"></i>
+            <span>Cómo llegar</span>
+            <div class="btn-glow"></div>
+          </a>
+        </div>
+
+        <!-- RECEPCIÓN -->
+        <div class="event-card reveal">
+          <div class="event-card-glow reception-glow"></div>
+          <div class="event-header">
+            <div class="event-icon-wrap reception">
+              <i class="fas fa-glass-cheers"></i>
+            </div>
+            <h3 class="event-title">Recepción</h3>
+          </div>
+          <div class="event-body">
+            <div class="event-detail">
+              <i class="fas fa-clock event-detail-icon"></i>
+              <div>
+                <span class="event-detail-label">Hora</span>
+                <span class="event-detail-val">5:30 PM</span>
+              </div>
+            </div>
+            <div class="event-detail">
+              <i class="fas fa-calendar-alt event-detail-icon"></i>
+              <div>
+                <span class="event-detail-label">Fecha</span>
+                <span class="event-detail-val">Sábado 23 · Mayo · 2026</span>
+              </div>
+            </div>
+            <div class="event-detail">
+              <i class="fas fa-map-marker-alt event-detail-icon"></i>
+              <div>
+                <span class="event-detail-label">Lugar</span>
+                <span class="event-detail-val">Tapalan Bajo Grande S/N</span>
+              </div>
+            </div>
+          </div>
+          <div class="map-container">
+            <div class="map-placeholder reception-map">
+              <div class="map-inner">
+                <i class="fas fa-map-marked-alt map-big-icon"></i>
+                <p>Recepción</p>
+              </div>
+            </div>
+          </div>
+          <a href="https://maps.app.goo.gl/BASFV3ZYPuGd7v6K7" target="_blank" class="map-btn reception-btn">
+            <i class="fas fa-directions"></i>
+            <span>Cómo llegar</span>
+            <div class="btn-glow"></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       REGALO MONETARIO
+  ═══════════════════════════════════════════════ -->
+  <section class="gift-section">
+    <div class="gift-bg"></div>
+    <div class="container">
+      <div class="gift-card reveal">
+        <div class="gift-glow-border"></div>
+        <div class="gift-icon-wrap">
+          <i class="fas fa-gift gift-main-icon"></i>
+          <div class="gift-sparkle s1"></div>
+          <div class="gift-sparkle s2"></div>
+          <div class="gift-sparkle s3"></div>
+        </div>
+        <h2 class="gift-title">Mesa de Regalos</h2>
+        <div class="gift-divider"></div>
+        <p class="gift-text">
+          Tu presencia es el mejor regalo para nosotros. Sin embargo, si deseas hacernos un obsequio, con cariño te comunicamos que nuestra preferencia es un <strong>regalo monetario</strong>, con el cual contribuirás a construir nuestro hogar y nuevos sueños juntos.
+        </p>
+        <div class="gift-badges">
+          <div class="gift-badge">
+            <i class="fas fa-hand-holding-heart"></i>
+            <span>Con amor</span>
+          </div>
+          <div class="gift-badge">
+            <i class="fas fa-coins"></i>
+            <span>Efectivo</span>
+          </div>
+          <div class="gift-badge">
+            <i class="fas fa-home"></i>
+            <span>Nuestro hogar</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       MENSAJE FINAL / CTA
+  ═══════════════════════════════════════════════ -->
+  <section class="closing-section">
+    <div class="closing-bg"></div>
+    <div class="container">
+      <div class="closing-content reveal">
+        <p class="closing-intro">Con amor eterno</p>
+        <h2 class="closing-names">Francisco Javier <span>&amp;</span> Rosa Elena</h2>
+        <p class="closing-date">23 · 05 · 2026</p>
+        <div class="closing-hearts">
+          <i class="fas fa-heart ch1"></i>
+          <i class="fas fa-heart ch2"></i>
+          <i class="fas fa-heart ch3"></i>
+        </div>
+        <p class="closing-msg">¡Esperamos verte en este día tan especial!</p>
+        <div class="closing-rings">
+          <i class="fas fa-ring ring-l"></i>
+          <i class="fas fa-infinity ring-inf"></i>
+          <i class="fas fa-ring ring-r"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════════ -->
+  <footer class="footer">
+    <p>Con amor, <strong>Francisco Javier &amp; Rosa Elena</strong> · 2026</p>
+    <p class="footer-sub">Hecho con <i class="fas fa-heart" style="color:#C9A84C"></i> para nuestro gran día</p>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════════
+       WELCOME OVERLAY (autoplay fix)
+  ═══════════════════════════════════════════════ -->
+  <div class="welcome-overlay" id="welcomeOverlay">
+    <div class="welcome-card">
+      <div class="welcome-rings">
+        <i class="fas fa-ring wring-l"></i>
+        <i class="fas fa-heart wring-heart"></i>
+        <i class="fas fa-ring wring-r"></i>
+      </div>
+      <h2 class="welcome-title">Francisco Javier<br/><span>&amp;</span><br/>Rosa Elena</h2>
+      <p class="welcome-date">23 · Mayo · 2026</p>
+      <div class="welcome-divider"></div>
+      <p class="welcome-sub">Toca para abrir la invitación<br/><span class="welcome-sub-music"><i class="fas fa-music"></i> con música</span></p>
+      <button class="welcome-btn" id="welcomeBtn">
+        <span>Abrir Invitación</span>
+        <i class="fas fa-heart"></i>
+        <div class="welcome-btn-glow"></div>
+      </button>
+    </div>
+    <div class="welcome-particles" id="welcomeParticles"></div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
